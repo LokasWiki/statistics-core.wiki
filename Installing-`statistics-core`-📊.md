@@ -1,7 +1,4 @@
 
-Installing `statistics-core` 📊
--------------------------------
-
 ### Using `pip` 🐍
 
 To install `statistics-core` using `pip`, follow these steps:
